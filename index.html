@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoVerse OS - Tech-Driven Sustainability</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="logo"><i class="fas fa-leaf"></i> EcoVerse OS</a>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="nav-links">
+                <a href="#hero">Home</a>
+                <a href="#what-we-do">What We Do</a>
+                <a href="#our-platform">Our Platform</a>
+                <a href="#why-choose-us">Why Choose Us</a>
+                <a href="#who-we-serve">Who We Serve</a>
+                <a href="team.html">Our Team</a>
+            </div>
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page 1 - Hero -->
+    <section id="hero">
+        <div class="hero-bg-pattern"></div>
+        <div class="particles" id="particles"></div>
+        <div class="section-container">
+            <div class="hero-content">
+                <h1><span>EcoVerse OS</span> – Tech-Driven Sustainability</h1>
+                <p class="subtitle">We turn sustainability data into smart, actionable insight.</p>
+                <p>EcoVerse OS is an intelligent platform that leverages AI, IoT, and blockchain to power real-time environmental monitoring and carbon accountability.</p>
+                <p class="subtitle">Make every footprint count — digitally, transparently, and effectively.</p>
+                <div class="cta-buttons">
+                    <a href="#get-started" class="cta-button">Get Started</a>
+                    <a href="#our-platform" class="cta-button secondary">See How It Works</a>
+                </div>
+            </div>
+            <a href="#what-we-do" class="scroll-down">
+                <span>Scroll Down</span>
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Page 2 - What We Do (Enhanced) -->
+    <section id="what-we-do">
+        <div class="section-container">
+            <h2 class="section-title">What We Do – <span>AI for the Planet</span></h2>
+            <p class="section-description">We deliver a full-stack sustainability operating system that transforms environmental data into actionable intelligence.</p>
+            
+            <div class="solution-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-button active" data-tab="monitoring">Real-Time Monitoring</button>
+                    <button class="tab-button" data-tab="analytics">AI Analytics</button>
+                    <button class="tab-button" data-tab="reporting">Automated Reporting</button>
+                    <button class="tab-button" data-tab="credits">Carbon Credits</button>
+                </div>
+                <div class="tab-content active" id="monitoring">
+                    <div class="tab-content-inner">
+                        <div class="tab-text">
+                            <h3>Comprehensive Environmental Monitoring</h3>
+                            <p>Our IoT network provides 24/7 monitoring of key sustainability metrics across your entire operation:</p>
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check-circle"></i> Carbon emissions tracking with 99.7% accuracy</li>
+                                <li><i class="fas fa-check-circle"></i> Energy consumption patterns</li>
+                                <li><i class="fas fa-check-circle"></i> Water usage and conservation</li>
+                                <li><i class="fas fa-check-circle"></i> Waste generation and diversion rates</li>
+                                <li><i class="fas fa-check-circle"></i> Supply chain environmental impact</li>
+                            </ul>
+                            <div class="tech-badges">
+                                <span class="tech-badge"><i class="fas fa-satellite"></i> Satellite Data</span>
+                                <span class="tech-badge"><i class="fas fa-wifi"></i> IoT Sensors</span>
+                                <span class="tech-badge"><i class="fas fa-cloud"></i> Cloud Integration</span>
+                            </div>
+                        </div>
+                        <div class="tab-image">
+                            <img src="Img/realtime.jpg" alt="Monitoring Dashboard">
+                            <div class="image-caption">Real-time monitoring dashboard showing facility emissions</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-content" id="analytics">
+                    <div class="tab-content-inner">
+                        <div class="tab-text">
+                            <h3>Predictive Sustainability Analytics</h3>
+                            <p>Our AI engine processes millions of data points to deliver actionable insights:</p>
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check-circle"></i> Emission forecasting models</li>
+                                <li><i class="fas fa-check-circle"></i> Waste reduction recommendations</li>
+                                <li><i class="fas fa-check-circle"></i> Energy optimization algorithms</li>
+                                <li><i class="fas fa-check-circle"></i> Scenario planning simulations</li>
+                                <li><i class="fas fa-check-circle"></i> Anomaly detection alerts</li>
+                            </ul>
+                            <div class="tech-badges">
+                                <span class="tech-badge"><i class="fas fa-brain"></i> Machine Learning</span>
+                                <span class="tech-badge"><i class="fas fa-chart-line"></i> Predictive Analytics</span>
+                                <span class="tech-badge"><i class="fas fa-database"></i> Big Data</span>
+                            </div>
+                        </div>
+                        <div class="tab-image">
+                            <img src="Img/carbon credit.jpg" alt="AI Analytics">
+                            <div class="image-caption">AI-powered analytics interface with predictive models</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-content" id="reporting">
+                    <div class="tab-content-inner">
+                        <div class="tab-text">
+                            <h3>Automated Compliance Reporting</h3>
+                            <p>Generate regulatory-ready reports with our automated reporting engine:</p>
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check-circle"></i> SEC climate disclosure compliance</li>
+                                <li><i class="fas fa-check-circle"></i> EU Taxonomy alignment reporting</li>
+                                <li><i class="fas fa-check-circle"></i> GRI and SASB framework support</li>
+                                <li><i class="fas fa-check-circle"></i> Custom report template builder</li>
+                                <li><i class="fas fa-check-circle"></i> Audit trail and version control</li>
+                            </ul>
+                            <div class="tech-badges">
+                                <span class="tech-badge"><i class="fas fa-file-alt"></i> Report Templates</span>
+                                <span class="tech-badge"><i class="fas fa-shield-alt"></i> Compliance Engine</span>
+                                <span class="tech-badge"><i class="fas fa-sync-alt"></i> Auto-Refresh</span>
+                            </div>
+                        </div>
+                        <div class="tab-image">
+                            <img src="Img/automatedrepo.jpg" alt="Reporting Dashboard">
+                            <div class="image-caption">Automated reporting dashboard with compliance indicators</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-content" id="credits">
+                    <div class="tab-content-inner">
+                        <div class="tab-text">
+                            <h3>Blockchain Carbon Credits</h3>
+                            <p>Tokenize and manage your environmental assets with our blockchain platform:</p>
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check-circle"></i> Carbon credit issuance and retirement</li>
+                                <li><i class="fas fa-check-circle"></i> Verified emission offset tracking</li>
+                                <li><i class="fas fa-check-circle"></i> Marketplace integration</li>
+                                <li><i class="fas fa-check-circle"></i> Immutable transaction history</li>
+                                <li><i class="fas fa-check-circle"></i> Smart contract automation</li>
+                            </ul>
+                            <div class="tech-badges">
+                                <span class="tech-badge"><i class="fas fa-link"></i> Blockchain</span>
+                                <span class="tech-badge"><i class="fas fa-coins"></i> Tokenization</span>
+                                <span class="tech-badge"><i class="fas fa-lock"></i> Immutable Records</span>
+                            </div>
+                        </div>
+                        <div class="tab-image">
+                            <img src="Img/carbon credit.jpg" alt="Carbon Credits">
+                            <div class="image-caption">Carbon credit management interface with blockchain verification</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="section-title">Our Core Capabilities</h3>
+            <div class="capabilities-grid">
+                <div class="capability-card">
+                    <i class="fas fa-satellite-dish"></i>
+                    <h3>IoT Sensor Network</h3>
+                    <p>Deploy our proprietary environmental sensors across facilities for real-time data collection on emissions, energy use, and more.</p>
+                    <div class="capability-metrics">
+                        <div class="metric">
+                            <div class="metric-value">500+</div>
+                            <div class="metric-label">Parameters Tracked</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-value">99.7%</div>
+                            <div class="metric-label">Accuracy</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="capability-card">
+                    <i class="fas fa-brain"></i>
+                    <h3>AI Carbon Scoring</h3>
+                    <p>Advanced algorithms that analyze your carbon footprint and provide actionable insights.</p>
+                    <div class="capability-metrics">
+                        <div class="metric">
+                            <div class="metric-value">10M+</div>
+                            <div class="metric-label">Data Points Analyzed</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-value">95%</div>
+                            <div class="metric-label">Prediction Accuracy</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="capability-card">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <h3>Smart Dashboards</h3>
+                    <p>Visualize and optimize your sustainability metrics with intuitive, real-time dashboards.</p>
+                    <div class="capability-metrics">
+                        <div class="metric">
+                            <div class="metric-value">50+</div>
+                            <div class="metric-label">Pre-built Templates</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-value">24/7</div>
+                            <div class="metric-label">Real-time Updates</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="capability-card">
+                    <i class="fas fa-link"></i>
+                    <h3>Blockchain Verification</h3>
+                    <p>Tokenized environmental credits with transparent, verifiable transactions on the blockchain.</p>
+                    <div class="capability-metrics">
+                        <div class="metric">
+                            <div class="metric-value">100%</div>
+                            <div class="metric-label">Tamper-proof</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-value">5s</div>
+                            <div class="metric-label">Verification Time</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="stats-container">
+                <div class="stat-item">
+                    <div class="stat-number" data-count="250">201</div>
+                    <div class="stat-label">Clients Worldwide</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="98">99%</div>
+                    <div class="stat-label">% Accuracy</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="45">70</div>
+                    <div class="stat-label">M Tons CO2 Reduced</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="24">24/7</div>
+                    <div class="stat-label">/7 Support</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 3 - Our Platform -->
+    <section id="our-platform">
+        <div class="section-container">
+            <div class="platform-content">
+                <div class="platform-text">
+                    <h2 class="section-title">Our Platform – <span>Real-Time Environmental Intelligence</span></h2>
+                    <p class="section-description">EcoVerse OS combines data from edge devices, satellites, and enterprise systems to provide a 360° view of your environmental impact. Users can visualize, predict, and optimize performance from a single platform.</p>
+                    
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h3>Real-Time Analytics</h3>
+                                <p>Monitor your environmental metrics with live dashboards and predictive analytics.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-project-diagram"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h3>Integration Ready</h3>
+                                <p>Seamlessly connect with your existing enterprise systems and IoT devices.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h3>Enterprise Security</h3>
+                                <p>Military-grade encryption and blockchain verification for all your data.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <p class="platform-tagline">Smart sensors. Smarter sustainability.</p>
+                </div>
+                <div class="platform-image">
+                    <img src="Img/ourplatform.jpg" alt="EcoVerse Platform Dashboard">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 4 - Why Choose Us -->
+    <section id="why-choose-us">
+        <div class="section-container">
+            <h2 class="section-title">Why <span>EcoVerse OS</span> – Transparent, Scalable, Smart</h2>
+            <p class="section-description">Built for modern ESG requirements, EcoVerse ensures traceable climate actions and simplifies compliance with global green standards. Our tools empower stakeholders to achieve measurable impact at scale.</p>
+            
+            <h3>Benefits:</h3>
+            <div class="benefits-list">
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <div class="benefit-text">
+                        <h3>Automated compliance reports</h3>
+                        <p>Generate regulatory-ready reports with a click, saving time and ensuring accuracy.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-link"></i>
+                    </div>
+                    <div class="benefit-text">
+                        <h3>Blockchain-verified actions</h3>
+                        <p>Immutable record of all sustainability actions for complete transparency.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="benefit-text">
+                        <h3>AI-driven recommendations</h3>
+                        <p>Personalized suggestions to reduce waste and improve efficiency.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <div class="benefit-text">
+                        <h3>Scalable for any organization</h3>
+                        <p>From small businesses to entire cities, our platform grows with your needs.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonials-section">
+                <h3 class="testimonials-title">What Our Clients Say</h3>
+                <div class="testimonials-container">
+                    <div class="testimonial-card">
+                        <div class="testimonial-text">
+                            EcoVerse OS transformed how we track our carbon footprint. The AI insights helped us reduce emissions by 28% in just 6 months.
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Sarah Johnson" class="author-avatar">
+                            <div class="author-info">
+                                <h4>Sarah Johnson</h4>
+                                <p>CSO, GreenFuture Inc.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-text">
+                            The blockchain verification gives us and our stakeholders complete confidence in our sustainability reporting.
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Michael Chen" class="author-avatar">
+                            <div class="author-info">
+                                <h4>Michael Chen</h4>
+                                <p>Director, Urban Sustainability</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-text">
+                            Implementing EcoVerse was seamless. Their team supported us every step of the way in our sustainability journey.
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Emma Rodriguez" class="author-avatar">
+                            <div class="author-info">
+                                <h4>Emma Rodriguez</h4>
+                                <p>CEO, EcoStart</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 5 - Who We Serve (Enhanced) -->
+    <section id="who-we-serve">
+        <div class="section-container">
+            <h2 class="section-title">Who We Serve – <span>Partners in Sustainability</span></h2>
+            <p class="section-description">EcoVerse OS empowers organizations across industries to achieve their sustainability goals through data-driven environmental intelligence.</p>
+            
+            <div class="sectors-container">
+                <div class="sector-tabs">
+                    <button class="sector-tab active" data-sector="corporates">Corporates</button>
+                    <button class="sector-tab" data-sector="cities">Cities</button>
+                    <button class="sector-tab" data-sector="consultants">Consultants</button>
+                    <button class="sector-tab" data-sector="startups">Startups</button>
+                </div>
+                
+                <div class="sector-content active" id="corporates">
+                    <div class="sector-content-inner">
+                        <div class="sector-text">
+                            <h3>Enterprise Sustainability Solutions</h3>
+                            <p>We help multinational corporations meet ESG commitments and regulatory requirements through comprehensive environmental monitoring and reporting.</p>
+                            
+                            <div class="sector-features">
+                                <div class="sector-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Automated ESG reporting for SEC, EU Taxonomy, and other frameworks</span>
+                                </div>
+                                <div class="sector-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Supply chain emissions monitoring across Tier 1-3 suppliers</span>
+                                </div>
+                                <div class="sector-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Board-level sustainability dashboards</span>
+                                </div>
+                                <div class="sector-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Investor-grade sustainability metrics</span>
+                                </div>
+                            </div>
+                            
+                            <div class="client-types">
+                                <h4>Ideal For:</h4>
+                                <div class="client-type-tags">
+                                    <span class="client-tag">Fortune 500 Companies</span>
+                                    <span class="client-tag">ESG Officers</span>
+                                    <span class="client-tag">Sustainability Teams</span>
+                                    <span class="client-tag">Compliance Departments</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sector-image">
+                            <img src="Img/cooperates.jpg" alt="Corporate Solutions">
+                            <div class="client-quote">
+                                <p>"EcoVerse reduced our sustainability reporting time by 80% while improving accuracy."</p>
+                                <div class="quote-author">- Global Manufacturing Firm</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="sector-content" id="cities">
+                    <div class="sector-content-inner">
+                        <div class="sector-text">
+                            <h3>Smart City Sustainability</h3>
+                            <p>We empower municipal governments to build greener, more sustainable urban environments.</p>
+                            
+                            <div class="sector-features">
+                                <div class="sector-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>City-wide carbon footprint measurement</span>
+                                </div>
+                                <div class="sector-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Public infrastructure monitoring</span>
+                                </div>
+                                <div class="sector-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Residential and commercial energy tracking</span>
+                                </div>
+                                <div class="sector-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Waste management optimization</span>
+                                </div>
+                            </div>
+                            
+                            <div class="client-types">
+                                <h4>Ideal For:</h4>
+                                <div class="client-type-tags">
+                                    <span class="client-tag">City Planners</span>
+                                    <span class="client-tag">Urban Developers</span>
+                                    <span class="client-tag">Municipal Governments</span>
+                                    <span class="client-tag">Public Works</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sector-image">
+                            <img src="Img/cities.jpg" alt="City Solutions">
+                            <div class="client-quote">
+                                <p>"With EcoVerse, we reduced city emissions by 15% in the first year of implementation."</p>
+                                <div class="quote-author">- European Capital City</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="sector-content" id="consultants">
+                    <div class="sector-content-inner">
+                        <div class="sector-text">
+                            <h3>Sustainability Consulting</h3>
+                            <p>We provide environmental consultants with powerful tools to deliver data-driven recommendations to their clients.</p>
+                            
+                            <div class="sector-features">
+                                <div class="sector-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>White-label reporting and dashboards</span>
+                                </div>
+                                <div class="sector-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Custom assessment frameworks</span>
+                                </div>
+                                <div class="sector-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Client collaboration tools</span>
+                                </div>
+                                <div class="sector-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Benchmarking against industry standards</span>
+                                </div>
+                            </div>
+                            
+                            <div class="client-types">
+                                <h4>Ideal For:</h4>
+                                <div class="client-type-tags">
+                                    <span class="client-tag">Environmental Consultants</span>
+                                    <span class="client-tag">Sustainability Auditors</span>
+                                    <span class="client-tag">ESG Advisors</span>
+                                    <span class="client-tag">Compliance Experts</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sector-image">
+                            <img src="Img/consultant.jpg" alt="Consulting Solutions">
+                            <div class="client-quote">
+                                <p>"EcoVerse allows us to deliver insights to clients that were previously impossible to quantify."</p>
+                                <div class="quote-author">- Leading Sustainability Consultancy</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="sector-content" id="startups">
+                    <div class="sector-content-inner">
+                        <div class="sector-text">
+                            <h3>Green Tech Innovation</h3>
+                            <p>We enable climate tech startups to build and scale their solutions with our developer-friendly platform.</p>
+                            
+                            <div class="sector-features">
+                                <div class="sector-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>API access to sustainability data</span>
+                                </div>
+                                <div class="sector-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Modular platform components</span>
+                                </div>
+                                <div class="sector-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Carbon credit marketplace integration</span>
+                                </div>
+                                <div class="sector-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Startup-friendly pricing</span>
+                                </div>
+                            </div>
+                            
+                            <div class="client-types">
+                                <h4>Ideal For:</h4>
+                                <div class="client-type-tags">
+                                    <span class="client-tag">Climate Tech Startups</span>
+                                    <span class="client-tag">Green SaaS Companies</span>
+                                    <span class="client-tag">Carbon Market Platforms</span>
+                                    <span class="client-tag">Sustainability App Developers</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sector-image">
+                            <img src="Img/startup.jpg" alt="Startup Solutions">
+                            <div class="client-quote">
+                                <p>"EcoVerse's API allowed us to build our carbon tracking app in weeks instead of months."</p>
+                                <div class="quote-author">- GreenTech Startup Founder</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="sector-benefits">
+                    <h3 class="section-title">Benefits Across All Sectors</h3>
+                    <div class="benefits-grid">
+                        <div class="benefit-card">
+                            <div class="benefit-number">01</div>
+                            <h4>Regulatory Compliance</h4>
+                            <p>Stay ahead of evolving environmental regulations with automated compliance tracking</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-number">02</div>
+                            <h4>Stakeholder Trust</h4>
+                            <p>Blockchain-verified data builds credibility with investors and customers</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-number">03</div>
+                            <h4>Operational Efficiency</h4>
+                            <p>Identify waste reduction opportunities that improve your bottom line</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-number">04</div>
+                            <h4>Competitive Advantage</h4>
+                            <p>Differentiate your organization with proven sustainability leadership</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="implementation-steps">
+                <h3 class="section-title">How We Work With Clients</h3>
+                <div class="steps-container">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h4>Needs Assessment</h4>
+                            <p>Our sustainability experts analyze your requirements and operational context</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h4>Custom Deployment</h4>
+                            <p>Tailored implementation of sensors, integrations, and dashboards</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h4>Training & Onboarding</h4>
+                            <p>Comprehensive training for your teams to ensure successful adoption</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h4>Ongoing Support</h4>
+                            <p>Continuous optimization and support from our sustainability specialists</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="client-logos">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/1280px-React-icon.svg.png" alt="Tech Company 1" class="client-logo">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Laravel.svg/1200px-Laravel.svg.png" alt="Tech Company 2" class="client-logo">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tailwind_CSS_Logo.svg/1024px-Tailwind_CSS_Logo.svg.png" alt="Tech Company 3" class="client-logo">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/UbuntuCoF.svg/1200px-UbuntuCoF.svg.png" alt="Tech Company 4" class="client-logo">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Git_icon.svg/1200px-Git_icon.svg.png" alt="Tech Company 5" class="client-logo">
+        </div>
+        </div>
+    </section>
+
+    <!-- Page 6 - Get Started -->
+    <section id="get-started">
+        <div class="section-container">
+            <h2 class="section-title">Build a <span>Cleaner Future</span></h2>
+            <p class="section-description">EcoVerse OS is calling on forward-thinking organizations to join the climate-tech revolution. Let's shape a more transparent, efficient, and sustainable planet.</p>
+            
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="organization">Organization</label>
+                    <input type="text" id="organization" name="organization">
+                </div>
+                <div class="form-group">
+                    <label for="interest">I'm interested in</label>
+                    <select id="interest" name="interest">
+                        <option value="demo">Product Demo</option>
+                        <option value="pricing">Pricing Information</option>
+                        <option value="partnership">Partnership Opportunities</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+            
+            <!--<div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>impact@ecoverse.ai</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-globe"></i>
+                    <span>www.ecoverse.ai</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>+234 123-4567</span>
+                </div>
+            </div>
+            
+            <div class="footer-logo">
+                <i class="fas fa-leaf"></i> EcoVerse OS
+            </div>
+            <p class="footer-tagline">Where Sustainability Meets Intelligence</p>
+            
+            <div class="social-links">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            
+            <p>&copy; 2023 EcoVerse OS. All rights reserved.</p>
+        </div>--?
+    </section>
+
+    <!-- Updated Footer Section -->
+<section id="get-started">
+    <div class="section-container">
+        <!-- ... (keep your existing get-started content) ... -->
+        
+        <div class="footer-content">
+            <div class="footer-contact">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+123 123-4567</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>impact@ecoverse.ai</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Sreet Church Lagos State Nigeria</span>
+                    </div>
+                </div>
+                
+                <div class="business-hours">
+                    <h4>Business Hours</h4>
+                    <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                    <p>Saturday: 10:00 AM - 4:00 PM</p>
+                    <p>Sunday: Closed</p>
+                </div>
+            </div>
+            
+            <div class="footer-logo-social">
+                <div class="footer-logo">
+                    <i class="fas fa-leaf"></i> EcoVerse OS
+                </div>
+                <p class="footer-tagline">Where Sustainability Meets Intelligence</p>
+                
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2023 EcoVerse OS. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Cookie Policy</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Back to Top Button -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
